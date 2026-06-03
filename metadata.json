@@ -1,0 +1,6 @@
+{
+  "name": "Jamkey",
+  "description": "A premium modern full-stack gaming marketplace with advanced search, user dashboard, admin dashboard, cart, billing, blog, and an AI Gaming Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
